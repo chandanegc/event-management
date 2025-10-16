@@ -158,48 +158,6 @@ The frontend will start on `http://localhost:3000`
 2. Change the "View in Timezone" dropdown in the Events section
 3. All events and logs automatically convert to the new timezone
 
-## Project Structure
-
-```
-directory/
-├── backend/
-│   ├── models/
-│   │   ├── Profile.js          # Profile schema
-│   │   └── Event.js            # Event schema with update logs
-│   ├── routes/
-│   │   ├── profiles.js         # Profile API endpoints
-│   │   └── events.js           # Event API endpoints
-│   ├── .env                    # Environment variables
-│   ├── server.js               # Express server setup
-│   └── package.json
-│
-├── frontend/
-│   ├── public/
-│   │   └── index.html
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── Header.js/css             # Main header with profile selector
-│   │   │   ├── ProfileSelector.js/css    # Profile dropdown component
-│   │   │   ├── AddProfileModal.js        # Add profile modal
-│   │   │   ├── CreateEvent.js/css        # Event creation form
-│   │   │   ├── EventsList.js/css         # Events list container
-│   │   │   ├── EventCard.js/css          # Individual event card
-│   │   │   ├── EditEventModal.js         # Edit event modal
-│   │   │   ├── EventLogsModal.js         # View logs modal
-│   │   │   └── Modal.css                 # Shared modal styles
-│   │   ├── store/
-│   │   │   └── useStore.js               # Zustand state management
-│   │   ├── utils/
-│   │   │   └── timezones.js              # Timezone utilities
-│   │   ├── App.js                        # Main app component
-│   │   ├── App.css
-│   │   ├── index.js
-│   │   └── index.css
-│   └── package.json
-│
-└── README.md
-```
-
 ## API Endpoints
 
 ### Profiles
@@ -260,16 +218,4 @@ Frontend: It will prompt to use another port
 
 The backend is configured to accept requests from any origin. If you still face CORS issues, check the `cors()` configuration in `server.js`.
 
-## Future Enhancements
 
-- User authentication and authorization
-- Event notifications/reminders
-- Recurring events
-- Event categories and tags
-- Calendar view
-- Export events to iCal format
-- Email notifications for event changes
-
-## License
-
-This project is created for educational purposes.
